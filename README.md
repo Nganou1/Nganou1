@@ -39,7 +39,7 @@ Disponible immédiatement · CDI, CDD ou mission en freelance · [LinkedIn](http
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Nganou1/projets-ia"><img src="https://github.com/Nganou1/projets-ia/raw/main/docs/banner.png" alt="Projets IA et machine learning" width="100%"></a>
-      <b>Projets IA & machine learning</b> · classification, ACP, deep learning : quatre notebooks exécutés et mesurés.
+      <b>Projets IA & machine learning</b> · régression, classification, grande dimension, vision par ordinateur : sept notebooks exécutés et mesurés.
     </td>
   </tr>
 </table>
